@@ -20,8 +20,8 @@ Please make use of the resources available here in the wiki.
 The plugin is extensively documented, and most things are covered and explained here.
 
 Please do not be offended if we respond to a question by pointing back here.
-The same questions are asked again and again,
-and the answers to most of them are readily available right here. :smile:
+If the answer is here,
+there is no reason to type it again. :smile:
 
 Please take a look through the Frequently Asked Questions page,
 and any sections which are relevant to your question before seeking support with us directly.
