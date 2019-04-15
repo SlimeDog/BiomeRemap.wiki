@@ -21,7 +21,7 @@ The plugin is extensively documented, and most things are covered and explained 
 
 Please do not be offended if we respond to a question by pointing back here.
 If the answer is here,
-there is no reason to type it again. :smile:
+there is no reason to type it again.
 
 Please take a look through the Frequently Asked Questions page,
 and any sections which are relevant to your question before seeking support with us directly.
