@@ -2,5 +2,6 @@ Set-up and configuration
 - [Start](https://github.com/SlimeDog/Thermostats/wiki/)
 - [Installation](https://github.com/SlimeDog/Thermostats/wiki/Installation)
 - [Configuration](https://github.com/SlimeDog/Thermostats/wiki/Configuration)
+  - [Biomes](https://github.com/SlimeDog/Thermostats/wiki/Biomes)
 - [Localization](https://github.com/SlimeDog/Thermostats/wiki/Localization)
 - [Frequently Asked Questions](https://github.com/SlimeDog/Thermostats/wiki/FrequentlyAskedQuestions)
