@@ -1,4 +1,9 @@
-For convenience, biomes are listed below in core-temperature order. Often, biomes with the same core-temperature will have similar replacement values. The list is current as of MC 1.14.
+For convenience, biomes are listed below in core-temperature order. This list is current as of MC 1.14.
+
+* Official list of valid biome ENUMs may be found at [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
+* Biome descriptions may be found at [https://minecraft.gamepedia.com/Biome](https://minecraft.gamepedia.com/Biome), sorted by biome type. 
+
+Snowfall occurs at temperatures below 0.15, so in the first eight biomes listed, and at higher elevations in mountainous biomes. Rain occurs at temperatures between 0.15 and 0.95.
 ```
 biome                                id     core-temperature
 SNOWY_TAIGA                          30     -0.5
