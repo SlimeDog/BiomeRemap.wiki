@@ -1,5 +1,3 @@
-## :construction: PAGE UNDER CONSTRUCTION :construction:
-
 Welcome to the Thermostats wiki. Here you will find complete documentation, including how to install, configure, and effectively use Thermostats.
 
 ## SUPPORT
@@ -12,7 +10,7 @@ We are here to help. Please seek help in the following places (in order of prefe
 
 #### :file_folder: Configuration files
 
-The _config.yml_ and _messages.yml_ files are heavily documented. They may have the answers you seek.
+The _config.yml_ and _messages.yml_ files are heavily documented. They may have the answers you seek. For convenience, they are replicated in the wiki (see the sidebar).
 
 #### :book: Wiki
 
@@ -23,7 +21,7 @@ Please do not be offended if we respond to a question by pointing back here.
 If the answer is here,
 there is no reason to type it again.
 
-Please take a look through the Frequently Asked Questions page,
+Please take a look through the Frequently Asked Questions,
 and any sections which are relevant to your question before seeking support with us directly.
 
 #### :speech_balloon: Discussion forum on Spigot
