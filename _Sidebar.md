@@ -4,4 +4,5 @@ Set-up and configuration
 - [Configuration](https://github.com/SlimeDog/Thermostats/wiki/Configuration)
   - [Biomes](https://github.com/SlimeDog/Thermostats/wiki/Biomes)
 - [Localization](https://github.com/SlimeDog/Thermostats/wiki/Localization)
+- [World Repair](https://github.com/SlimeDog/Thermostats/wiki/WorldRepair)
 - [Frequently Asked Questions](https://github.com/SlimeDog/Thermostats/wiki/FrequentlyAskedQuestions)
