@@ -1,5 +1,3 @@
-:construction: PAGE UNDER CONSTRUCTION :construction:
-
 Due to the way world creation and chunk generation work in Spigot, **Thermostats** cannot remap biomes in the chunks that are initially generated on world creation. The newly-created chunks are generated before **Thermostats** can remap them. If you want them to be included in the biome remapping, they must be reset manually (and since these chunks are most likely in the world spawn area, you probably do want them remapped). World repair is a little complicated. There are three different procedures that can be used to accomplish it. We recommend option 1.
 
 ### Initial steps, before executing one of the world repair options
