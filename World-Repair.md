@@ -13,7 +13,7 @@ Edit _**plugins/Thermostats/config.yml**_. Replace _**world_name_goes_here**_ wi
 - Stop the server.
 - Save a backup of the server data.
 
-### Option 1: World regeneration using region deletion
+### World Repair Option 1: Region deletion
 After the target world has been generated, the initial chunks may be removed and regenerated.
 
 This procedure must be executed while the server is stopped.
@@ -23,7 +23,7 @@ This procedure must be executed while the server is stopped.
   > rm _**name_of_target_world**_/region/*
 - Start the server. The initial chunks will be regenerated, under the influence of **Thermostats**.
 
-### Option 2: World regeneration using **WorldRegen**
+### World Repair Option 2: **WorldRegen**
 After the target world has been generated, the initial chunks may be removed and regenerated. **WorldRegen** supports removal and regeneration of complete worlds (except the primary world).
 
 This procedure will be executed while the server is running.
@@ -36,8 +36,8 @@ This procedure will be executed while the server is running.
 
   The initial chunks will be regenerated, under the influence of **Thermostats**. 
 
-### Option 3: Chunk replacement using **WorldEdit**
-After the target world has been generated, the initial chunks may be removed and regenerated, while the server is running. **WorldEdit** supports selection and regeneration of existing chunks (or larger areas).
+### World Repair Option 3: **WorldEdit**
+After the target world has been generated, the initial chunks may be removed and regenerated, while the server is running. **WorldEdit** supports selection and regeneration of individual chunks (or larger areas).
 
 This procedure will be executed while the server is running. It is very labor intensive, so is not recommended. But it is the only method that can regenerate only select portions of a world. Note that if the selected area is large, the server will lag sufficiently that players will be disconnected. 
 
