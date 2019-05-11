@@ -1,10 +1,10 @@
-Welcome to the Thermostats wiki. Here you will find complete documentation, including how to install, configure, and effectively use Thermostats.
+Welcome to the **Thermostats** wiki. Here you will find complete documentation, including how to install, configure, and effectively use **Thermostats**.
 
 ## SUPPORT
 
-Free support for Thermostats is offered by me (SlimeDog) and other community members.
+Free support for **Thermostats** is offered by SlimeDog and other community members.
 
-### I would like help downloading / installing / configuring / using Thermostats
+### I would like help downloading / installing / configuring / using **Thermostats**
 
 We are here to help. Please seek help in the following places (in order of preference).
 
@@ -21,7 +21,7 @@ Please do not be offended if we respond to a question by pointing back here.
 If the answer is here,
 there is no reason to type it again.
 
-Please take a look through the Frequently Asked Questions,
+Please take a look through the _**Frequently Asked Questions**_,
 and any sections which are relevant to your question before seeking support with us directly.
 
 #### :speech_balloon: Discussion forum on Spigot
