@@ -26,7 +26,7 @@ and any sections which are relevant to your question before seeking support with
 
 #### :speech_balloon: Discussion forum on Spigot
 
-We monitor the discussion forum actively,
+We monitor the [Spigot discussion forum](https://www.spigotmc.org/threads/biomeremap.393754/page-9999) actively,
 and we will respond as soon as humanly possible (please understand that we sleep sometimes).
 
 ***
