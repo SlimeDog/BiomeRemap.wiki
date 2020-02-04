@@ -1,10 +1,10 @@
-Welcome to the **Thermostats** wiki. Here you will find complete documentation, including how to install, configure, and effectively use **Thermostats**.
+Welcome to the **BiomeRemap** wiki. Here you will find complete documentation, including how to install, configure, and effectively use **BiomeRemap**.
 
 ## SUPPORT
 
-Free support for **Thermostats** is offered by SlimeDog and other community members.
+Free support for **BiomeRemap** is offered by SlimeDog and other community members.
 
-### I would like help downloading / installing / configuring / using **Thermostats**
+### I would like help downloading / installing / configuring / using **BiomeRemap**
 
 We are here to help. Please seek help in the following places (in order of preference).
 
