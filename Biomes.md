@@ -65,12 +65,16 @@ DESERT_LAKES                       Dry/Warm
 ERODED_BADLANDS                    Dry/Warm
 MODIFIED_BADLANDS_PLATEAU          Dry/Warm
 MODIFIED_WOODED_BADLANDS_PLATEAU   Dry/Warm
-NETHER                             Dry/Warm
 SAVANNA                            Dry/Warm
 SAVANNA_PLATEAU                    Dry/Warm
 SHATTERED_SAVANNA                  Dry/Warm
 SHATTERED_SAVANNA_PLATEAU          Dry/Warm
 WOODED_BADLANDS_PLATEAU            Dry/Warm
+BASALT_DELTAS                      Nether
+CRIMSON_FOREST                     Nether
+NETHER_WASTES                      Nether
+SOUL_SAND_VALLEY                   Nether
+WARPED_FOREST                      Nether
 END_BARRENS                        End
 END_HIGHLANDS                      End
 END_MIDLANDS                       End
