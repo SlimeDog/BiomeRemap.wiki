@@ -1,9 +1,13 @@
-Due to the way world creation and chunk generation work in Spigot, **BiomeRemap** cannot remap biomes in the chunks that are initially generated on world creation. The newly-created chunks are generated before **BiomeRemap** can remap them. If you want them to be included in the biome remapping, they must be reset manually (and since these chunks are most likely in the world spawn area, you probably do want them remapped). World repair is a little complicated. There are three different procedures that can be used to accomplish it. We recommend option 1.
+As a consequence of the way world creation and chunk generation work, BiomeRemap cannot remap biomes in the chunks that are initially generated on world creation. The newly-created chunks are generated before BiomeRemap can remap them. If you want them to be included in the biome remapping, they must be reset manually (and since these chunks are most likely in the world spawn area, you probably do want them remapped).
 
-### Initial steps, before executing one of the world repair options
+Similarly, existing chunks in imported worlds will not be automatically remapped by BiomeRemap. They must be reset manually.
+
+Finally, it should go without saying, but we will anyway: Changes of this magnitude should always be performed first on a test server, in order to verify that the results meet expectations. We strongly recommend saving a server backup before installing and using any new plugin.
+
+### Initial steps, before making world repairs
 - Make a backup of the server data.
 - Configure **BiomeRemap** to remap the target world.
-Edit _**plugins/BiomeRemap/config.yml**_. Replace _**world_name_goes_here**_ with the name of the target world.
+See [Configuration](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration).
 - Start the server. The logs will display the following warning, which may be safely ignored:
   > [Server thread/WARN]: [BiomeRemap] World with name '_**name_of_target_world**_' was not found
 - Create the target world. For **Multiverse-Core**, the command is:
@@ -13,7 +17,15 @@ Edit _**plugins/BiomeRemap/config.yml**_. Replace _**world_name_goes_here**_ wit
 - Stop the server.
 - Save a backup of the server data.
 
-### World Repair Option 1: Region deletion
+### World Repair Option 1: BiomeRemap commands
+After the target world has been generated, identify the initially-created regions. These may be found in the region subdirectory of the world directory. They will be of the form _**world**_/region/r._**X**_._**Y**_.mca.
+
+For each region, execute
+> biomeremap region _**world**_ _**X**_ _**Y**_
+
+The commands may be executed in-game or at the console. Progress will be reported. The remapping process is CPU-intensive, and will likely result in server response lag. Ideally, it should be performed with player offline.
+
+### World Repair Option 2: Region deletion
 After the target world has been generated, the initial chunks may be removed and regenerated.
 
 This procedure must be executed while the server is stopped.
@@ -22,33 +34,3 @@ This procedure must be executed while the server is stopped.
 - Remove all MC regions of the target world. For **Linux**, the command is:
   > rm _**name_of_target_world**_/region/*
 - Start the server. The initial chunks will be regenerated, under the influence of ** BiomeRemap**.
-
-### World Repair Option 2: **WorldRegen**
-After the target world has been generated, the initial chunks may be removed and regenerated. **WorldRegen** supports removal and regeneration of complete worlds (except the primary world).
-
-This procedure will be executed while the server is running.
-
-- Install **WorldRegen**. Note: At this writing, **WorldRegen** was not available for Spigot 1.14.x.
-- Start the server.
-- Connect to the console.
-- Regenerate the target world.
-  > worldregen _**name_of_target_world**_
-
-  The initial chunks will be regenerated, under the influence of ** BiomeRemap**. 
-
-### World Repair Option 3: **WorldEdit**
-After the target world has been generated, the initial chunks may be removed and regenerated, while the server is running. **WorldEdit** supports selection and regeneration of individual chunks (or larger areas).
-
-This procedure will be executed while the server is running. It is very labor intensive, so is not recommended. But it is the only method that can regenerate only select portions of a world. Note that if the selected area is large, the server will lag sufficiently that players will be disconnected. 
-
-- Start the server.
-- Connect to the server with an account that has full **WorldEdit** permissions.
-- Select a chunk (or larger area). To select the current chunk, the command is:
-  > //chunk
-
-  To select a larger area, use the **WorldEdit** wand or position-selection commands.
-- Regenerate the selected area.
-  > //regen
-- Repeat until all desired areas have been regenerated.
-
-**WorldEdit** changes may not be reflected until the player disconnects and reconnects.
