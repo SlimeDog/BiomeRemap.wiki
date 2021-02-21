@@ -1,4 +1,4 @@
-For convenience, biomes are listed below, sorted by temperature type. This list is current as of MC 1.15.
+For convenience, biomes are listed below, sorted by temperature type. This list is current as of MC 1.16.5.
 
 * Official list of valid biome ENUMs may be found at [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
 * Biome descriptions may be found at [https://minecraft.gamepedia.com/Biome](https://minecraft.gamepedia.com/Biome), sorted by biome type. 
