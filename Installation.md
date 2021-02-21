@@ -1,7 +1,7 @@
 Initial installation should always be performed first on a test server, in order to verify configuration and results. We strongly recommend saving a server backup before installing any new plugin.
 
 - Ensure that your server is running Spigot or Paper 1.14.4 or later. **BiomeRemap** does not support previous Spigot versions or other non-Spigot variants.
-- Download the appropriate release from the Version History tab.
+- Download the appropriate release from the [Version History](https://www.spigotmc.org/resources/biome-remap.70973/history) tab.
 - Stop the server.
 - Move the jar file to the **plugins/** directory. Remove any previous jar file.
 - Start the server.
