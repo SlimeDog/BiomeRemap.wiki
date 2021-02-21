@@ -1,4 +1,4 @@
-The default configuration file should be fine to get started, with one exception: The snowbound biomemap must be assigned to one or more worlds; as discussed above, this should be a new world. To assign a biomemap to a world, find this line in plugins/BiomeRemap/config.yml
+The default configuration file should be fine to get started, with one exception: The snowbound biomemap must be assigned to one or more worlds; as discussed above, this should be a new world. To assign a biomemap to a world, find this line in `plugins/BiomeRemap/config.yml`
 ```
   - world_name_goes_here
 ```
