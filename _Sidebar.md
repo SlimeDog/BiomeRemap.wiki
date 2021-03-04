@@ -1,4 +1,4 @@
-▪ [Start](https://github.com/SlimeDog/Thermostats/wiki/)<br>
+▪ [Overview](https://github.com/SlimeDog/Thermostats/wiki/)<br>
 ▪ [Installation](https://github.com/SlimeDog/Thermostats/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/Thermostats/wiki/Configuration)<br>
 &nbsp; &nbsp; ▪ [Biomes](https://github.com/SlimeDog/Thermostats/wiki/Biomes)<br>
