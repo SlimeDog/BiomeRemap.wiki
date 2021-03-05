@@ -6,7 +6,7 @@
 
 ### Description
 
-The **chunk** remaps the specified chunk, according to the assigned biomemap.
+The **chunk** command remaps the specified chunk, according to the assigned biomemap.
 
 ### Required console parameters
 
