@@ -11,6 +11,7 @@
 &nbsp; &nbsp; ▪ [Remap region](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-region)<br>
 &nbsp; &nbsp; ▪ [Scan chunk](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-chunk)<br>
 &nbsp; &nbsp; ▪ [Scan region](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-region)<br>
+&nbsp; &nbsp; ▪ [Remap reload](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-reload)<br>
 ▪ [World Repair](https://github.com/SlimeDog/BiomeRemap/wiki/World-Repair)<br>
 ▪ [Support](https://github.com/SlimeDog/BiomeRemap/wiki/Support)<br>
 ▪ [FAQ](https://github.com/SlimeDog/BiomeRemap/wiki/FrequentlyAskedQuestions)<br>
