@@ -8,13 +8,13 @@ Players have no permissions by default; all permissions default to <b>OP</b>.
 <table>
 <tr><td><b>command</b></td> <td><b>use</b></td><td><b>permission</b></td></tr>
 <tr><td>bmap help</td><td>Display plugin help and command parameters</td>                             <td>biomeremap.use</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-list">bmap list</a></td>     <td>List configured biomemaps</td><td>biomeremap.use</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-info">bmap info</a></td>       <td>Show information and configured worlds for a biomemap</td><td>biomeremap.use</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-chunk">bmap chunk</a></td>       <td>Remap a MC chunk</td><td>biomeremap.remap</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-region">bmap region</a></td>      <td>Remap a MC region</td><td>biomeremap.remap</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-chunk">bmap scan chunk</a></td>  <td>Scan a MC chunk</td><td>biomeremap.scan</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-region">bmap scan region</a></td> <td>Scan a MC region</td><td>biomeremap.scan</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-reload">bmap reload</a></td>    <td>Reload configuration and messages</td><td>phd.reload</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-list">biomeremap list</a></td>     <td>List configured biomemaps</td><td>biomeremap.use</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-info">biomeremap info</a></td>       <td>Show information and configured worlds for a biomemap</td><td>biomeremap.use</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-chunk">biomeremap chunk</a></td>       <td>Remap a MC chunk</td><td>biomeremap.remap</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-region">biomeremap region</a></td>      <td>Remap a MC region</td><td>biomeremap.remap</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-chunk">biomeremap scan chunk</a></td>  <td>Scan a MC chunk</td><td>biomeremap.scan</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-region">biomeremap scan region</a></td> <td>Scan a MC region</td><td>biomeremap.scan</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-reload">biomeremap reload</a></td>    <td>Reload configuration and messages</td><td>phd.reload</td></tr>
 </table>
 
 Tab-completion is implemented for all commands.
