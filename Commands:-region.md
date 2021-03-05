@@ -6,7 +6,7 @@
 
 ### Description
 
-The **region** remaps the specified region, according to the assigned biomemap.
+The **region** command remaps the specified region, according to the assigned biomemap.
 
 ### Required console parameters
 
