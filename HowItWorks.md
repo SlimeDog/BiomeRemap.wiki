@@ -6,7 +6,7 @@ Remapping is generally triggered by player movement through the world, but can a
 
 BiomeRemap is provided for your enjoyment and entertainment. We cannot guarantee that the results will meet your needs or desires.
 
-❗ ### Caveats and warnings
+### ❗ Caveats and warnings
 The most important caveats:
 * <u>Biome remapping cannot be reversed.</u> Always backup the server before using this plugin, and test the functionality before you use it on a production server.
 * <u>Region remapping is a cpu-intensive activity.</u> During region remapping, TPS will drop well below levels that support interactive play. It should be performed only on a quiescent server, with no players on-line. For the best player experience, worlds should be pre-generated using tools such as **Chunky** or **WorldBorder**.
