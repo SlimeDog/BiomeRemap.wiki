@@ -40,7 +40,7 @@ Remapping chunk world:world_whitedog x:0 z:0
 Remap complete
 ```
 
-### Caveats and warnings
+❗ ### Caveats and warnings
 
 The most important caveats:
 * <u>Biome remapping cannot be reversed.</u> Always backup the server before using this plugin, and test the functionality before you use it on a production server.
