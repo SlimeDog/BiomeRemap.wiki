@@ -54,6 +54,12 @@ Remapping region world:world_whitedog x:0 z:0
 Remap complete
 ```
 
+### Caveats and warnings
+
+The most important caveats:
+* <u>Biome remapping cannot be reversed.</u> Always backup the server before using this plugin, and test the functionality before you use it on a production server.
+* <u>Region remapping is a cpu-intensive activity.</u> During region remapping, TPS will drop well below levels that support interactive play. It should be performed only on a quiescent server, with no players on-line. For the best player experience, worlds should be pre-generated using tools such as Chunky or WorldBorder.
+
 ### Localization
 
 Messages may be localized. See [Localization](https://github.com/SlimeDog/BiomeRemap/wiki/Localization).
