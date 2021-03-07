@@ -13,5 +13,6 @@
 &nbsp; &nbsp; ▪ [Scan region](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-region)<br>
 &nbsp; &nbsp; ▪ [Remap reload](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-reload)<br>
 ▪ [World Repair](https://github.com/SlimeDog/BiomeRemap/wiki/World-Repair)<br>
-▪ [Placeholders](https://github.com/SlimeDog/BiomeRemap/wiki/Placeholders)<br><!-- ▪ [Support](https://github.com/SlimeDog/BiomeRemap/wiki/Support)<br> -->
+▪ [Placeholders](https://github.com/SlimeDog/BiomeRemap/wiki/Placeholders)<br>
+▪ [Support](https://github.com/SlimeDog/BiomeRemap/wiki/)<br>
 ▪ [FAQ](https://github.com/SlimeDog/BiomeRemap/wiki/FrequentlyAskedQuestions)<br>
