@@ -33,10 +33,10 @@ This procedure must be executed while the server is stopped.
 - Verify that the server is stopped, and that a backup of the server data has been saved.
 - Remove all MC regions of the target world. For **Linux**, the command is:
   > rm _**name_of_target_world**_/region/*
-- Start the server. The initial chunks will be regenerated, under the influence of ** BiomeRemap**.
+- Start the server. The initial chunks will be regenerated, under the influence of **BiomeRemap**.
 
-### Caveats and warnings
+### ❗ Caveats and warnings
 
 The most important caveats:
 * <u>Biome remapping cannot be reversed.</u> Always backup the server before using this plugin, and test the functionality before you use it on a production server.
-* <u>Region remapping is a cpu-intensive activity.</u> During region remapping, TPS will drop well below levels that support interactive play. It should be performed only on a quiescent server, with no players on-line. For the best player experience, worlds should be pre-generated using tools such as Chunky or WorldBorder.
+* <u>Region remapping is a cpu-intensive activity.</u> During region remapping, TPS will drop well below levels that support interactive play. It should be performed only on a quiescent server, with no players on-line. For the best player experience, worlds should be pre-generated using tools such as **[Chunky](https://www.spigotmc.org/resources/chunky.81534/)** or **[WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/)**.
