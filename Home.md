@@ -31,6 +31,7 @@ and we will respond as soon as humanly possible (please understand that we sleep
 
 ***
 
+<!--
 [Emoticons](https://gist.github.com/rxaviers/7360908)
 :speech_balloon:
 :snowflake:
@@ -52,3 +53,4 @@ and we will respond as soon as humanly possible (please understand that we sleep
 :cyclone:
 :mag:
 :notebook:
+-->
