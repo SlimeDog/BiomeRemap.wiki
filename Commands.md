@@ -14,7 +14,7 @@ Players have no permissions by default; all permissions default to <b>OP</b>.
 <tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-region">biomeremap region</a></td>      <td>Remap a MC region</td><td>biomeremap.remap</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-chunk">biomeremap scan chunk</a></td>  <td>Scan a MC chunk</td><td>biomeremap.scan</td></tr>
 <tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-region">biomeremap scan region</a></td> <td>Scan a MC region</td><td>biomeremap.scan</td></tr>
-<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-reload">biomeremap reload</a></td>    <td>Reload configuration and messages</td><td>phd.reload</td></tr>
+<tr><td><a href="https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-reload">biomeremap reload</a></td>    <td>Reload configuration and messages</td><td>biomeremap.reload</td></tr>
 </table>
 
 Tab-completion is implemented for all commands.
