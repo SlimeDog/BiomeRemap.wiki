@@ -1,6 +1,27 @@
 Welcome to the **BiomeRemap** wiki. Here you will find complete documentation, including how to install, configure, and effectively use **BiomeRemap**.
 
-## SUPPORT
+### Metrics
+
+By default, **BiomeRemap** collects and transmits anonymous statistics to **bStats**.
+<!--
+These data include:
+* a unique anonymous identifier for the server
+* the server operating system, version, and architecture
+* the server CPU core count
+* the server Java version
+* the server Spigot version
+* the server mode: online or offline
+* the number of players online
+* the **BiomeRemap** version
+-->
+Data collection may be disabled in the configuration, or generally in the **bStats** configuration.
+
+We appreciate these usage statistics, and hope that you will leave them enabled.
+All information may be publicly viewed on **[bStats](https://bstats.org/plugin/bukkit/BiomeRemap/)**.
+
+***
+
+### SUPPORT
 
 Free support for **BiomeRemap** is offered by SlimeDog and other community members.
 
@@ -28,8 +49,6 @@ and any sections which are relevant to your question before seeking support with
 
 We monitor the [Spigot discussion forum](https://www.spigotmc.org/threads/biomeremap.393754/page-9999) actively,
 and we will respond as soon as humanly possible (please understand that we sleep sometimes).
-
-***
 
 <!--
 [Emoticons](https://gist.github.com/rxaviers/7360908)
