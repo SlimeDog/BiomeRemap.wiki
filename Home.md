@@ -1,5 +1,16 @@
 Welcome to the **BiomeRemap** wiki. Here you will find complete documentation, including how to install, configure, and effectively use **BiomeRemap**.
 
+***
+
+### Version support
+
+▪ BiomeRemap 2.3.1 supports Spigot 1.17.x and Paper 1.17.x
+▪ BiomeRemap 2.2.1 supports Spigot 1.16.x and Paper 1.16.x
+▪ BiomeRemap 2.0.3 supports Spigot 1.15.2
+▪ BiomeRemap 1.0.1 supports Spigot 1.14.4​
+
+***
+
 ### Metrics
 
 By default, **BiomeRemap** collects and transmits anonymous statistics to **bStats**.
