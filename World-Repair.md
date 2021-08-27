@@ -32,6 +32,8 @@ This procedure must be executed while the server is stopped.
 
 - Verify that the server is stopped, and that a backup of the server data has been saved.
 - Remove all MC regions of the target world. For **Linux**, the command is:
+  > rm _**name_of_target_world**_/entities/*
+  > rm _**name_of_target_world**_/poi/*
   > rm _**name_of_target_world**_/region/*
 - Start the server. The initial chunks will be regenerated, under the influence of **BiomeRemap**.
 
