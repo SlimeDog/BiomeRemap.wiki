@@ -1,6 +1,6 @@
-As a consequence of the way world creation and chunk generation work, BiomeRemap cannot remap biomes in the chunks that are initially generated on world creation. The newly-created chunks are generated before BiomeRemap can remap them. If you want them to be included in the biome remapping, they must be reset manually (and since these chunks are most likely in the world spawn area, you probably do want them remapped).
+As a consequence of the way world creation and chunk generation work, **BiomeRemap** cannot remap biomes in the chunks that are initially generated on world creation. The newly-created chunks are generated before **BiomeRemap** can remap them. If you want them to be included in the biome remapping, they must be reset manually (and since these chunks are most likely in the world spawn area, you probably do want them remapped).
 
-Similarly, existing chunks in imported worlds will not be automatically remapped by BiomeRemap. They must be reset manually.
+Similarly, existing chunks in imported worlds will not be automatically remapped by **BiomeRemap**. They must be reset manually.
 
 Finally, it should go without saying, but we will anyway: Changes of this magnitude should always be performed first on a test server, in order to verify that the results meet expectations. We strongly recommend saving a server backup before installing and using any new plugin.
 
@@ -17,11 +17,11 @@ See [Configuration](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration).
 - Stop the server.
 - Save a backup of the server data.
 
-### World Repair Option 1: BiomeRemap commands
-After the target world has been generated, identify the initially-created regions. These may be found in the region subdirectory of the world directory. They will be of the form _**world**_/region/r._**X**_._**Y**_.mca.
+### World Repair Option 1: **BiomeRemap** commands
+After the target world has been generated, identify the initially-created regions. These may be found in the region subdirectory of the world directory. They will be of the form _**world**_/region/r._**x**_._**z**_.mca.
 
 For each region, execute
-> biomeremap region _**world**_ _**X**_ _**Y**_
+> biomeremap region _**world**_ _**x**_ _**z**_
 
 The commands may be executed in-game or at the console. Progress will be reported. The remapping process is CPU-intensive, and will likely result in server response lag. Ideally, it should be performed with player offline.
 
