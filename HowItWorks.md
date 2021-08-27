@@ -8,6 +8,6 @@ BiomeRemap is provided for your enjoyment and entertainment. We cannot guarantee
 
 ### ⚠️ Caveats and warnings
 The most important caveats:
-* <u>Unmapped chunks.</u> Chunks generated before **BiomeRemap** is enabled (or installed) will need to be remapped with [commands](https://github.com/SlimeDog/BiomeRemap/wiki/Commands).
+* <u>Unmapped chunks.</u> Chunks generated before **BiomeRemap** is enabled (or installed) will need to be remapped with [commands](https://github.com/SlimeDog/BiomeRemap/wiki/Commands). See [World Repair](https://github.com/SlimeDog/BiomeRemap/wiki/World-Repair) for more details.
 * <u>Biome remapping cannot be reversed.</u> Always backup the server before using this plugin, and test the functionality before you use it on a production server.
 * <u>Region remapping is a cpu-intensive activity.</u> During region remapping, TPS will drop well below levels that support interactive play. It should be performed only on a quiescent server, with no players on-line. For the best player experience, worlds should be pre-generated using tools such as **[Chunky](https://www.spigotmc.org/resources/chunky.81534/)** (preferred) or [Chunkmaster](https://www.spigotmc.org/resources/chunkmaster.71351/) or **[WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/)**.
