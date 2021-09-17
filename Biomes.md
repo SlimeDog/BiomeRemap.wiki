@@ -3,11 +3,15 @@ For convenience, biomes are listed below, sorted by temperature type. This list 
 * Official list of valid biome ENUMs may be found at [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
 * Biome descriptions may be found at [https://minecraft.gamepedia.com/Biome](https://minecraft.gamepedia.com/Biome), sorted by biome type. 
 ```
-biome name                         biome type
+biome name                         biome type        introduced
 FROZEN_RIVER                       Snowy
+GROVE                              Snowy             1.18
 ICE_SPIKES                         Snowy
+LOFTY_PEAKS                        Snowy             1.18
+SNOWCAPPED_PEAKS                   Snowy             1.18
 SNOWY_BEACH                        Snowy
 SNOWY_MOUNTAINS                    Snowy
+SNOWY_SLOPES                       Snowy             1.18
 SNOWY_TAIGA_HILLS                  Snowy
 SNOWY_TAIGA_MOUNTAINS              Snowy
 SNOWY_TAIGA                        Snowy
@@ -45,6 +49,7 @@ FOREST                             Temperate/Lush
 JUNGLE_EDGE                        Temperate/Lush
 JUNGLE_HILLS                       Temperate/Lush
 JUNGLE                             Temperate/Lush
+SNOWY_SLOPES                       Temperate/Lush    1.18
 MODIFIED_JUNGLE_EDGE               Temperate/Lush
 MODIFIED_JUNGLE                    Temperate/Lush
 MUSHROOM_FIELD_SHORE               Temperate/Lush
@@ -69,6 +74,7 @@ SAVANNA                            Dry/Warm
 SAVANNA_PLATEAU                    Dry/Warm
 SHATTERED_SAVANNA                  Dry/Warm
 SHATTERED_SAVANNA_PLATEAU          Dry/Warm
+STONY_PEAKS                        Dry/Warm          1.18
 WOODED_BADLANDS_PLATEAU            Dry/Warm
 BASALT_DELTAS                      Nether
 CRIMSON_FOREST                     Nether
