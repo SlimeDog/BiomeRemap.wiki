@@ -1,5 +1,5 @@
-For convenience, biomes are listed below, sorted by temperature type. This list is current as of MC 1.16.5.
-
+For convenience, biomes are listed below, sorted by temperature type. This list is current as of MC 1.18.
+* Biomes marked with `*` do not generate naturally, beginning with MC 1.18.
 * Official list of valid biome ENUMs may be found at [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
 * Biome descriptions may be found at [https://minecraft.gamepedia.com/Biome](https://minecraft.gamepedia.com/Biome), sorted by biome type. 
 ```
@@ -10,23 +10,23 @@ ICE_SPIKES                         Snowy
 LOFTY_PEAKS                        Snowy             1.18
 SNOWCAPPED_PEAKS                   Snowy             1.18
 SNOWY_BEACH                        Snowy
-SNOWY_MOUNTAINS                    Snowy
+SNOWY_MOUNTAINS                    Snowy             *
 SNOWY_SLOPES                       Snowy             1.18
-SNOWY_TAIGA_HILLS                  Snowy
-SNOWY_TAIGA_MOUNTAINS              Snowy
 SNOWY_TAIGA                        Snowy
+SNOWY_TAIGA_HILLS                  Snowy             *
+SNOWY_TAIGA_MOUNTAINS              Snowy             *
 SNOWY_TUNDRA                       Snowy
 GIANT_SPRUCE_TAIGA                 Cold
-GIANT_SPRUCE_TAIGA_HILLS           Cold
+GIANT_SPRUCE_TAIGA_HILLS           Cold              *
 GIANT_TREE_TAIGA                   Cold
-GIANT_TREE_TAIGA_HILLS             Cold
+GIANT_TREE_TAIGA_HILLS             Cold              *
 GRAVELLY_MOUNTAINS                 Cold
-MODIFIED_GRAVELLY_MOUNTAINS        Cold
+MODIFIED_GRAVELLY_MOUNTAINS        Cold              *
 MOUNTAINS                          Cold
 STONE_SHORE                        Cold
 TAIGA                              Cold
-TAIGA_HILLS                        Cold
-TAIGA_MOUNTAINS                    Cold
+TAIGA_HILLS                        Cold              *
+TAIGA_MOUNTAINS                    Cold              *
 WOODED_MOUNTAINS                   Cold
 COLD_OCEAN                         Ocean
 DEEP_COLD_OCEAN                    Ocean
@@ -37,45 +37,47 @@ DEEP_WARM_OCEAN                    Ocean
 FROZEN_OCEAN                       Ocean * (colder)
 LUKEWARM_OCEAN                     Ocean
 OCEAN                              Ocean
-BAMBOO_JUNGLE_HILLS                Temperate/Lush
 BAMBOO_JUNGLE                      Temperate/Lush
+BAMBOO_JUNGLE_HILLS                Temperate/Lush    *
 BEACH                              Temperate/Lush
-BIRCH_FOREST_HILLS                 Temperate/Lush
 BIRCH_FOREST                       Temperate/Lush
-DARK_FOREST_HILLS                  Temperate/Lush
+BIRCH_FOREST_HILLS                 Temperate/Lush    *
 DARK_FOREST                        Temperate/Lush
+DARK_FOREST_HILLS                  Temperate/Lush    *
+DRIPSTONE_CAVES                    Temperate/Lush    1.17
 FLOWER_FOREST                      Temperate/Lush
 FOREST                             Temperate/Lush
-JUNGLE_EDGE                        Temperate/Lush
-JUNGLE_HILLS                       Temperate/Lush
 JUNGLE                             Temperate/Lush
-SNOWY_SLOPES                       Temperate/Lush    1.18
-MODIFIED_JUNGLE_EDGE               Temperate/Lush
-MODIFIED_JUNGLE                    Temperate/Lush
-MUSHROOM_FIELD_SHORE               Temperate/Lush
+JUNGLE_EDGE                        Temperate/Lush
+JUNGLE_HILLS                       Temperate/Lush    *
+LUSH_CAVES                         Temperate/Lush    1.17
+MODIFIED_JUNGLE                    Temperate/Lush    *
+MODIFIED_JUNGLE_EDGE               Temperate/Lush    *
+MUSHROOM_FIELD_SHORE               Temperate/Lush    *
 MUSHROOM_FIELDS                    Temperate/Lush
 PLAINS                             Temperate/Lush
 RIVER                              Temperate/Lush
+STONY_PEAKS                        Temperate/Lush    1.18
 SUNFLOWER_PLAINS                   Temperate/Lush
-SWAMP_HILLS                        Temperate/Lush
 SWAMP                              Temperate/Lush
+SWAMP_HILLS                        Temperate/Lush    *
 TALL_BIRCH_FOREST                  Temperate/Lush
-TALL_BIRCH_HILLS                   Temperate/Lush
-WOODED_HILLS                       Temperate/Lush
-BADLANDS                           Dry/Warm
-BADLANDS_PLATEAU                   Dry/Warm
-DESERT                             Dry/Warm
-DESERT_HILLS                       Dry/Warm
-DESERT_LAKES                       Dry/Warm
-ERODED_BADLANDS                    Dry/Warm
-MODIFIED_BADLANDS_PLATEAU          Dry/Warm
-MODIFIED_WOODED_BADLANDS_PLATEAU   Dry/Warm
-SAVANNA                            Dry/Warm
-SAVANNA_PLATEAU                    Dry/Warm
-SHATTERED_SAVANNA                  Dry/Warm
-SHATTERED_SAVANNA_PLATEAU          Dry/Warm
-STONY_PEAKS                        Dry/Warm          1.18
-WOODED_BADLANDS_PLATEAU            Dry/Warm
+TALL_BIRCH_HILLS                   Temperate/Lush    *
+WOODED_HILLS                       Temperate/Lush    *
+BADLANDS                           Warm/Dry
+BADLANDS_PLATEAU                   Warm/Dry          *
+DESERT                             Warm/Dry
+DESERT_HILLS                       Warm/Dry          *
+DESERT_LAKES                       Warm/Dry          *
+ERODED_BADLANDS                    Warm/Dry
+MODIFIED_BADLANDS_PLATEAU          Warm/Dry          *
+MODIFIED_WOODED_BADLANDS_PLATEAU   Warm/Dry          *
+SAVANNA                            Warm/Dry
+SAVANNA_PLATEAU                    Warm/Dry
+SHATTERED_SAVANNA                  Warm/Dry
+SHATTERED_SAVANNA_PLATEAU          Warm/Dry          *
+STONY_PEAKS                        Warm/Dry          1.18
+WOODED_BADLANDS_PLATEAU            Warm/Dry
 BASALT_DELTAS                      Nether
 CRIMSON_FOREST                     Nether
 NETHER_WASTES                      Nether
