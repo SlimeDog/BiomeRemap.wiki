@@ -34,7 +34,7 @@ DEEP_FROZEN_OCEAN                  Ocean
 DEEP_LUKEWARM_OCEAN                Ocean
 DEEP_OCEAN                         Ocean
 DEEP_WARM_OCEAN                    Ocean
-FROZEN_OCEAN                       Ocean * (colder)
+FROZEN_OCEAN                       Ocean (colder)
 LUKEWARM_OCEAN                     Ocean
 OCEAN                              Ocean
 BAMBOO_JUNGLE                      Temperate/Lush
