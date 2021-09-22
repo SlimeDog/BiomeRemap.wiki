@@ -2,16 +2,17 @@
 ▪ [How It Works](https://github.com/SlimeDog/BiomeRemap/wiki/HowItWorks)<br>
 ▪ [Installation](https://github.com/SlimeDog/BiomeRemap/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration)<br>
-&nbsp; &nbsp; ▪ [Biomes](https://github.com/SlimeDog/BiomeRemap/wiki/Biomes)<br>
+&nbsp;&nbsp; ▫ [Change log 2.3.1 to 2.4.0](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration-change-log-2.3.1-to-2.4.0)<br>
+&nbsp;&nbsp; ▪ [Biomes](https://github.com/SlimeDog/BiomeRemap/wiki/Biomes)<br>
 ▪ [Localization](https://github.com/SlimeDog/BiomeRemap/wiki/Localization)<br>
 ▪ [Commands & Permissions](https://github.com/SlimeDog/BiomeRemap/wiki/Commands)<br>
-&nbsp; &nbsp; ▪ [List](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-list)<br>
-&nbsp; &nbsp; ▪ [Info](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-info)<br>
-&nbsp; &nbsp; ▪ [Remap chunk](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-chunk)<br>
-&nbsp; &nbsp; ▪ [Remap region](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-region)<br>
-&nbsp; &nbsp; ▪ [Scan chunk](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-chunk)<br>
-&nbsp; &nbsp; ▪ [Scan region](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-region)<br>
-&nbsp; &nbsp; ▪ [Remap reload](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-reload)<br>
+&nbsp;&nbsp; ▪ [List](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-list)<br>
+&nbsp;&nbsp; ▪ [Info](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-info)<br>
+&nbsp;&nbsp; ▪ [Remap chunk](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-chunk)<br>
+&nbsp;&nbsp; ▪ [Remap region](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-region)<br>
+&nbsp;&nbsp; ▪ [Scan chunk](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-chunk)<br>
+&nbsp;&nbsp; ▪ [Scan region](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-scan-region)<br>
+&nbsp;&nbsp; ▪ [Remap reload](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-reload)<br>
 ▪ [World Repair](https://github.com/SlimeDog/BiomeRemap/wiki/World-Repair)<br>
 ▪ [Placeholders](https://github.com/SlimeDog/BiomeRemap/wiki/Placeholders)<br>
 ▪ [Support](https://github.com/SlimeDog/BiomeRemap/wiki/)<br>
