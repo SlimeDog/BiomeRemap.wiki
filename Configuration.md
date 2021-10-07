@@ -10,5 +10,5 @@ All biomes for 1.14 through 1.18 are included in the configured biomemaps. Biome
 
 It is a vanilla Minecraft feature that rain and snow are interspersed in FROZEN_OCEAN and DEEP_FROZEN_OCEAN biomes, due to variable internal temperatures. In order to work around this feature and produce snow worldwide, ocean biomes are remapped to FROZEN_RIVER in the default snowbound biomemap, starting with version 2.0.x. You may change this mapping in the configuration.
 
-[Current config.yml](https://github.com/SlimeDog/BiomeRemap/blob/master/src/main/resources/config.yml)
+[Current config.yml](https://github.com/SlimeDog/BiomeRemap/blob/one17d1/src/main/resources/config.yml)
 
