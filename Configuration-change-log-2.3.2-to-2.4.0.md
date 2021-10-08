@@ -25,8 +25,8 @@ Fourteen biomes were renamed in Minecraft 1.18.
       windswept_savanna                 formerly shattered_savanna
       wooded_badlands                   formerly wooded_badlands_plateau
 ```
-### Demoted biomes
-Twenty-four biomes were demoted in Minecraft 1.18, and are no longer naturally generated.
+### Removed biomes
+Twenty-five biomes were removed from the code in Minecraft 1.18.
 ```
       badlands_plateau
       bamboo_jungle_hills
@@ -47,13 +47,14 @@ Twenty-four biomes were demoted in Minecraft 1.18, and are no longer naturally g
       shattered_savanna_plateau
       snowy_mountains 
       snowy_taiga_hills 
+      snowy_taiga_mountains 
       swamp_hills
       taiga_hills
       taiga_mountain
       tall_birch_hills
       wooded_hills
 ```
-For completeness, they are included in the biomemaps, but they should no longer be used as replacement biomes.
+They can no longer be used as replacement biomes.
 The following changes were made to the default replacement biomes:
 ```
       snowy_taiga_hills &rarr; snowy_taiga
@@ -63,7 +64,7 @@ The following changes were made to the default replacement biomes:
 ⚠️ The biomes of previously generated chunks with the demoted biomes will not be changed.
 
 ### New biomes
-Six new biomes were added in Minecraft 1.18. These were added to the boilerroom and snowbound biomemaps:
+Six new biomes were added in Minecraft 1.18. These were added to the boilerroom and snowbound biomemaps.
 ```
       grove
       lofty_peaks
