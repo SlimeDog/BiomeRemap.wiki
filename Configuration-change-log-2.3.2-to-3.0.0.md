@@ -5,7 +5,7 @@ These changes must be performed manually; **BiomeRemap** does not change the fil
 ## config.yml
 ⚠️ The biome list changed substantially in Minecraft 1.18. The configuration file has been updated to reflect the changes.
 
-⚠️ **BiomeRemap** will be certified for Minecraft 1.18 only.
+⚠️ **BiomeRemap 3.0.0** will be certified for Minecraft 1.18 only.
 
 ### Renamed biomes
 Fourteen biomes were renamed in Minecraft 1.18.
