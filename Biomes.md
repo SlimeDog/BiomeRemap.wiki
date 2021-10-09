@@ -1,5 +1,5 @@
-For convenience, biomes are listed below, sorted by temperature type. This list is current as of MC 1.18.
-* Biomes marked with `*` do not generate naturally, beginning with MC 1.18.
+For convenience, biomes are listed below, sorted by temperature type. This list is current as of MC 1.18 21w39a.
+* Biomes marked with `*` do not generate naturally, beginning with MC 1.18 21w39a. They have be removed entirely (see 21w40a).
 * Official list of valid biome ENUMs may be found at [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
 * Biome descriptions may be found at [https://minecraft.gamepedia.com/Biome](https://minecraft.gamepedia.com/Biome), sorted by biome type. 
 ```
