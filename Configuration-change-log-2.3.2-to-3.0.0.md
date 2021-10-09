@@ -15,7 +15,6 @@ Fourteen biomes were renamed in Minecraft 1.18.
       old_growth_birch_forest           formerly tall_birch_forest
       old_growth_pine_taiga             formerly giant_pine_taiga
       old_growth_spruce_taiga           formerly giant_spruce_taiga
-      small_end_islands                 formerly
       snowy_plains                      formerly snowy_tundra
       sparse_jungle                     formerly jungle_edge
       stony_shore                       formerly stone_shore
