@@ -1,17 +1,18 @@
-For convenience, biomes are listed below, sorted by temperature type. This list is current as of MC 1.18 21w39a.
-* Biomes marked with `*` do not generate naturally, beginning with MC 1.18 21w39a. They have be removed entirely (see 21w40a).
-* Official list of valid biome ENUMs may be found at [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
+For convenience, biomes are listed below, sorted by temperature type. This list is current as of MC 1.18 [21w39a](https://minecraft.fandom.com/wiki/Java_Edition_21w39a).
+* Biomes marked with `*` do not generate naturally, beginning with MC 1.18 [21w39a](https://minecraft.fandom.com/wiki/Java_Edition_21w39a). 
+* Biomes marked with `*`  may be removed entirely or renamed in future snapshots or releases (see [21w40a](https://minecraft.fandom.com/wiki/Java_Edition_21w40a)).
+* Official list of valid SpigotMC biome ENUMs may be found at [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
 * Biome descriptions may be found at [https://minecraft.gamepedia.com/Biome](https://minecraft.gamepedia.com/Biome), sorted by biome type. 
 ```
 biome name                         biome type        introduced
 FROZEN_RIVER                       Snowy
-GROVE                              Snowy             1.18
+GROVE                              Snowy             1.18-21w39a
 ICE_SPIKES                         Snowy
-LOFTY_PEAKS                        Snowy             1.18
-SNOWCAPPED_PEAKS                   Snowy             1.18
+LOFTY_PEAKS                        Snowy             1.18-21w39a
+SNOWCAPPED_PEAKS                   Snowy             1.18-21w39a
 SNOWY_BEACH                        Snowy
 SNOWY_MOUNTAINS                    Snowy             *
-SNOWY_SLOPES                       Snowy             1.18
+SNOWY_SLOPES                       Snowy             1.18-21w39a
 SNOWY_TAIGA                        Snowy
 SNOWY_TAIGA_HILLS                  Snowy             *
 SNOWY_TAIGA_MOUNTAINS              Snowy             *
@@ -57,7 +58,7 @@ MUSHROOM_FIELD_SHORE               Temperate/Lush    *
 MUSHROOM_FIELDS                    Temperate/Lush
 PLAINS                             Temperate/Lush
 RIVER                              Temperate/Lush
-STONY_PEAKS                        Temperate/Lush    1.18
+STONY_PEAKS                        Temperate/Lush    1.18-21w39a
 SUNFLOWER_PLAINS                   Temperate/Lush
 SWAMP                              Temperate/Lush
 SWAMP_HILLS                        Temperate/Lush    *
@@ -76,7 +77,7 @@ SAVANNA                            Warm/Dry
 SAVANNA_PLATEAU                    Warm/Dry
 SHATTERED_SAVANNA                  Warm/Dry
 SHATTERED_SAVANNA_PLATEAU          Warm/Dry          *
-STONY_PEAKS                        Warm/Dry          1.18
+STONY_PEAKS                        Warm/Dry          1.18-21w39a
 WOODED_BADLANDS_PLATEAU            Warm/Dry
 BASALT_DELTAS                      Nether
 CRIMSON_FOREST                     Nether
