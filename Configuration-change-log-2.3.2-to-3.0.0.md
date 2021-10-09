@@ -8,7 +8,7 @@ These changes must be performed manually; **BiomeRemap** does not change the fil
 ⚠️ **BiomeRemap 3.0.0** will be certified for Minecraft 1.18 only.
 
 ### Renamed biomes
-Fourteen biomes were renamed in Minecraft 1.18.
+Fourteen biomes were renamed in Minecraft 1.18-21w40a.
 ```
       frozen_peaks                      formerly snowcapped_peaks
       jagged_peaks                      formerly lofty_peaks
@@ -24,8 +24,8 @@ Fourteen biomes were renamed in Minecraft 1.18.
       windswept_savanna                 formerly shattered_savanna
       wooded_badlands                   formerly wooded_badlands_plateau
 ```
-### Removed biomes
-Twenty-five biomes were removed from the code in Minecraft 1.18.
+### Deleted biomes
+Twenty-five biomes were deleted from the code in Minecraft 1.18-21w40a.
 ```
       badlands_plateau
       bamboo_jungle_hills
@@ -53,17 +53,17 @@ Twenty-five biomes were removed from the code in Minecraft 1.18.
       tall_birch_hills
       wooded_hills
 ```
-They can no longer be used as replacement biomes.
+Started with Minecraft 1.18, they cannot be used as replacement biomes in **BiomeRemap**.
 The following changes were made to the default replacement biomes:
 ```
-      snowy_taiga_hills &rarr; snowy_taiga
-      snowy_taiga_mountains &rarr; snowy_slopes
+      snowy_taiga_hills     changed to  snowy_taiga
+      snowy_taiga_mountains changed to  snowy_slopes
 ```
 
-⚠️ The biomes of previously generated chunks with the demoted biomes will not be changed.
+⚠️ Previously generated chunks containing deleted biomes may be changed by [commands](https://github.com/SlimeDog/BiomeRemap/wiki/Commands), if desired, after appropriate configuration changes.
 
 ### New biomes
-Six new biomes were added in Minecraft 1.18. These were added to the boilerroom and snowbound biomemaps.
+Six new biomes were added in Minecraft 1.18-21w39a. These were added to the boilerroom and snowbound biomemaps.
 ```
       grove
       lofty_peaks
