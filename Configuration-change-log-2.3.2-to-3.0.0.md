@@ -8,7 +8,7 @@ These changes must be performed manually; **BiomeRemap** does not change the fil
 ⚠️ **BiomeRemap 3.0.0** will be certified for Minecraft 1.18 only.
 
 ### Renamed biomes
-Fourteen biomes were renamed in Minecraft 1.18-21w40a.
+Thirteen biomes were renamed in Minecraft 1.18-21w40a.
 ```
       frozen_peaks                      formerly snowcapped_peaks
       jagged_peaks                      formerly lofty_peaks
@@ -19,8 +19,8 @@ Fourteen biomes were renamed in Minecraft 1.18-21w40a.
       sparse_jungle                     formerly jungle_edge
       stony_shore                       formerly stone_shore
       windswept_forest                  formerly wooded_mountains
-      windswept_gravelly_hills          formerly gravelly_hills
-      windswept_hills                   formerly extreme_hills
+      windswept_gravelly_hills          formerly gravelly_mountains
+      windswept_hills                   formerly extreme_hills/mountains
       windswept_savanna                 formerly shattered_savanna
       wooded_badlands                   formerly wooded_badlands_plateau
 ```
