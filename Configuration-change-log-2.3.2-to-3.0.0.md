@@ -49,7 +49,7 @@ Twenty-five biomes were deleted from the code in Minecraft 1.18-21w40a.
       snowy_taiga_mountains 
       swamp_hills
       taiga_hills
-      taiga_mountain
+      taiga_mountains
       tall_birch_hills
       wooded_hills
 ```
