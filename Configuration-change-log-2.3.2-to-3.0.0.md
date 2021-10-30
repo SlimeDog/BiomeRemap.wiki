@@ -25,12 +25,13 @@ Thirteen biomes were renamed in Minecraft 1.18-21w40a.
       wooded_badlands                   formerly wooded_badlands_plateau
 ```
 ### Deleted biomes
-Twenty-five biomes were deleted from the code in Minecraft 1.18-21w40a.
+Twenty-five biomes were deleted from the code in Minecraft 1.18-21w40a, and another one in 1.18-21w43a.
 ```
       badlands_plateau
       bamboo_jungle_hills
       birch_forest_hills
       dark_forest_hills
+      deep_warm_ocean                   (21w43a)
       desert_hills
       desert_lakes
       giant_spruce_taiga_hills
