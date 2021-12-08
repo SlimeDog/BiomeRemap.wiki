@@ -1,4 +1,4 @@
-As a consequence of the way world creation and chunk generation work, **BiomeRemap** cannot remap biomes in the chunks that are initially generated on world creation. The newly-created chunks are generated before **BiomeRemap** can remap them. If you want them to be included in the biome remapping, they must be reset manually (and since these chunks are most likely in the world spawn area, you probably do want them remapped).
+As a consequence of the way world creation and chunk generation work, **BiomeRemap** cannot remap biomes in the chunks that are initially generated on world creation. The newly-created chunks are generated before **BiomeRemap** can remap them. If you want them to be included in the biome remapping, they must be reset manually (and since these chunks are most likely in and around the world spawn area, you probably do want them remapped).
 
 Similarly, existing chunks in imported worlds will not be automatically remapped by **BiomeRemap**. They must be reset manually.
 
