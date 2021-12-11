@@ -1,3 +1,4 @@
+(Note that the header comment -- BiomeRemap version -- was incorrect. It should have been 2.3.1.)
 ```
 # BiomeRemap
 # This file must contain valid YAML code. A YAML checker may be found at http://www.yamllint.com
@@ -12,7 +13,7 @@
 #   BiomeRemap 1.0.1    Spigot 1.14.4     
 #   BiomeRemap 2.0.3    Spigot 1.15.2     
 #   BiomeRemap 2.2.1    Spigot and Paper 1.16.5     
-#   BiomeRemap 2.3.1    Spigot and Paper 1.17
+#   BiomeRemap 3.0.0    Spigot and Paper 1.17
 #
 # ========== CAVEATS AND WARNINGS ==================================================================
 # BiomeRemap is provided for your enjoyment and entertainment. We cannot guarantee that the results
