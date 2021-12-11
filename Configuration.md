@@ -10,18 +10,26 @@ Only biomes for the current Minecraft version are included in the configured bio
 
 It is a vanilla Minecraft feature that rain and snow are interspersed in FROZEN_OCEAN and DEEP_FROZEN_OCEAN biomes, due to variable internal temperatures. In order to work around this feature and produce snow worldwide, ocean biomes are remapped to FROZEN_RIVER in the default snowbound biomemap, starting with version 2.0.x. You may change this mapping in the configuration.
 
-[Default config.yml for BiomeRemap 3.0.0 (MC 1.18)](https://github.com/SlimeDog/BiomeRemap/blob/master/src/main/resources/config.yml)
+## Default configuration files
+#### BiomeRemap 3.0.0 (MC 1.18)
+[config.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-3.0.0)<br>
+[messages.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-messages.yml-for-BiomeRemap-3.0.0)
 
-<!--
-[Current config.yml in source code](https://github.com/SlimeDog/BiomeRemap/blob/one17d1/src/main/resources/config.yml)
--->
+#### BiomeRemap 2.3.2 (MC 1.17.1)
+[config.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-2.3.2)<br>
+[messages.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-messages.yml-for-BiomeRemap-2.3.2)
 
-[Default config.yml for BiomeRemap 2.3.1 (MC 1.17.1)](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-2.3.1)
+#### BiomeRemap 2.3.1 (MC 1.17)
+[config.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-2.3.1)<br>
+[messages.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-messages.yml-for-BiomeRemap-2.3.1)
 
-[Default config.yml for BiomeRemap 2.2.1 (MC 1.16.5)](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-2.2.1)
+#### BiomeRemap 2.2.1 (MC 1.16.5)
+[config.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-2.2.1)
 
-[Default config.yml for BiomeRemap 2.0.3 (MC 1.15.2)](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-2.0.3)
+#### BiomeRemap 2.0.3 (MC 1.15.2)
+[config.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-2.0.3)
 
-[Default config.yml for BiomeRemap 1.0.1 (MC 1.14.4)](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-1.0.1)
+#### BiomeRemap 1.0.1 (MC 1.14.4)
+[config.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-1.0.1)
 
 
