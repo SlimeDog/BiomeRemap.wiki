@@ -73,6 +73,7 @@ Six new biomes were added in Minecraft 1.18-21w39a. These were added to the boil
 ```
 
 #### diff BiomeRemap/releases/2.3.2/config.yml BiomeRemap/releases/3.0.0/config.yml
+(Note that the header comment -- line 14 BiomeRemap 2.3.2 -- was incorrect. It should be 2.3.2.)
 ```
 14c14,18
 < #   BiomeRemap 2.3.1    Spigot and Paper 1.17.1
