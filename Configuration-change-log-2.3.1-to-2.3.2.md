@@ -4,10 +4,10 @@ These changes must be performed manually; **BiomeRemap** does not change the fil
 ### Comments
 There were a few corrections to comments. These do not affect **BiomeRemap** operationally, but are useful to human readers.
 
-### Remap correction
+#### Remap correction
 ice_spikes should be remapped to mountains in the boilerroom biomemap. Consequently, ice_spikes may be found in remapped regions. These may be corrected by commands when found.
 
-### diff BiomeRemap/releases/2.3.1/config.yml BiomeRemap/releases/2.3.2/config.yml
+#### diff BiomeRemap/releases/2.3.1/config.yml BiomeRemap/releases/2.3.2/config.yml
 (Note that the header comments -- line 14 BiomeRemap versions -- were incorrect. They should be 2.3.1 and 2.3.2, respectively.)
 ```
 14c14
@@ -52,3 +52,5 @@ ice_spikes should be remapped to mountains in the boilerroom biomemap. Consequen
 ---
 >         replacement-biome: mountains
 ```
+## messages.yml
+No changes
