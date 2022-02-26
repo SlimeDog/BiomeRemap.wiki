@@ -1,3 +1,5 @@
+![BiomeRemap-wiki](https://user-images.githubusercontent.com/17748923/155857483-b291491d-983b-4cfc-bcb6-a42e8f8e7185.png)
+
 ## Commands & Permissions
 
 All commands may be run at the console.
