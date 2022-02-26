@@ -1,3 +1,5 @@
+![BiomeRemap-wiki](https://user-images.githubusercontent.com/17748923/155857483-b291491d-983b-4cfc-bcb6-a42e8f8e7185.png)
+
 Two placeholders are available to display the biome in which the player is currently standing. They are recognized by PlaceholderAPI, so may be used in scoreboards or tablists or wherever.
 
 <table>
