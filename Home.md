@@ -1,3 +1,5 @@
+![BiomeRemap-wiki](https://user-images.githubusercontent.com/17748923/155857483-b291491d-983b-4cfc-bcb6-a42e8f8e7185.png)
+
 Welcome to the **BiomeRemap** wiki. Here you will find complete documentation, including how to install, configure, and effectively use **BiomeRemap**.
 
 ***
