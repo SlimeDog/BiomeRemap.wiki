@@ -1,3 +1,5 @@
+![BiomeRemap-wiki](https://user-images.githubusercontent.com/17748923/155857483-b291491d-983b-4cfc-bcb6-a42e8f8e7185.png)
+
 These changes must be performed manually; **BiomeRemap** does not change the files automatically.
 
 ## config.yml
