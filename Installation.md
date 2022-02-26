@@ -1,3 +1,5 @@
+![BiomeRemap-wiki](https://user-images.githubusercontent.com/17748923/155857483-b291491d-983b-4cfc-bcb6-a42e8f8e7185.png)
+
 Initial installation should always be performed first on a test server, in order to verify configuration and results. We strongly recommend saving a server backup before installing any new plugin.
 
 - Ensure that your server is running Spigot or Paper 1.14.4 or later. **BiomeRemap** does not support previous Spigot versions or other non-Spigot variants.
