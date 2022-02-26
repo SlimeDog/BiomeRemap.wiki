@@ -1,3 +1,5 @@
+![BiomeRemap-wiki](https://user-images.githubusercontent.com/17748923/155857483-b291491d-983b-4cfc-bcb6-a42e8f8e7185.png)
+
 For convenience, biomes are listed below, sorted by temperature type. This list is current as of [Minecraft 1.18](https://minecraft.fandom.com/wiki/Java_Edition_1.18).
 * The official list of valid SpigotMC biome ENUMs may be found at [https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/block/Biome.html).
 * Biome descriptions may be found at [https://minecraft.fandom.com/wiki/Biome](https://minecraft.fandom.com/wiki/Biome), sorted by biome type. 
