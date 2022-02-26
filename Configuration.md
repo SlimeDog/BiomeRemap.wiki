@@ -1,3 +1,5 @@
+![BiomeRemap-wiki](https://user-images.githubusercontent.com/17748923/155857483-b291491d-983b-4cfc-bcb6-a42e8f8e7185.png)
+
 The default configuration file should be fine to get started, with one exception: The snowbound biomemap must be assigned to one or more worlds; as discussed above, this should be a new world. To assign a biomemap to a world, find this line in `plugins/BiomeRemap/config.yml`
 ```
   - world_name_goes_here
