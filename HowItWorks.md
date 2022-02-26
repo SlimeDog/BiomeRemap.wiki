@@ -1,3 +1,5 @@
+![BiomeRemap-wiki](https://user-images.githubusercontent.com/17748923/155857483-b291491d-983b-4cfc-bcb6-a42e8f8e7185.png)
+
 **BiomeRemap** is based on a simple idea: Imagine that we discovered a perpetually cold world, where ice and snow covered everything, even deserts and swamps. It would be a new Ice Age, without the Woolly Mammoths.
 
 **BiomeRemap** makes that possible, by remapping biomes as chunks are generated in configured worlds. We can configure a cold world that will be covered in ice and snow. Or we can configure a temperate world that will have universal rain, or a hot world where it never rains. Conveniently, the original terrain, flora, mobs, and structures are retained. (Of course, only mobs consistent with the new biomes will be spawned after the biomes have been remapped.) The configurations are world-specific.
