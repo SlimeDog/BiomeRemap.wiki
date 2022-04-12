@@ -16,7 +16,7 @@ Welcome to the **BiomeRemap** wiki. Here you will find complete documentation, i
 
 **BiomeRemap 1.0.1** was certified for **Spigot 1.14.4** only.
 
-**BiomeRemap** may or may not work on previous Spigot or Paper releases, or on other non-Spigot variants.
+**BiomeRemap** will not be backported to support previous Spigot/Paper releases or other non-Spigot variants; please don't ask.
 
 🚩 Only certified releases are supported.
 
