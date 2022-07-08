@@ -17,7 +17,6 @@ It is a vanilla Minecraft feature that rain and snow are interspersed in FROZEN_
 [config.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-3.0.4)<br>
 [messages.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-messages.yml-for-BiomeRemap-3.0.4)
 
-## Default configuration files
 #### BiomeRemap 3.0.0 (MC 1.18)
 [config.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-config.yml-for-BiomeRemap-3.0.0)<br>
 [messages.yml](https://github.com/SlimeDog/BiomeRemap/wiki/Default-messages.yml-for-BiomeRemap-3.0.0)
