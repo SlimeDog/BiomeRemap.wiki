@@ -18,3 +18,5 @@
 ▪ [Placeholders](https://github.com/SlimeDog/BiomeRemap/wiki/Placeholders)<br>
 ▪ [Support](https://github.com/SlimeDog/BiomeRemap/wiki/)<br>
 ▪ [FAQ](https://github.com/SlimeDog/BiomeRemap/wiki/FrequentlyAskedQuestions)<br>
+
+<a href="https://www.spigotmc.org/resources/70973/">![download-on-spigot](https://user-images.githubusercontent.com/17748923/187102011-b72e0f1d-ba74-4cb2-a69e-46f48cb364b5.png)</a>
