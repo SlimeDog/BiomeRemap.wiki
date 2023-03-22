@@ -2,8 +2,10 @@
 ▪ [How It Works](https://github.com/SlimeDog/BiomeRemap/wiki/HowItWorks)<br>
 ▪ [Installation](https://github.com/SlimeDog/BiomeRemap/wiki/Installation)<br>
 ▪ [Configuration](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration)<br>
-&nbsp;&nbsp; ▫ [Change log 2.3.1 to 2.3.2](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration-change-log-2.3.1-to-2.3.2)<br>
+&nbsp;&nbsp; ▫ [Change log 3.1.0 to 3.2.0](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration-change-log-3.1.0-to-3.2.0)<br>
+&nbsp;&nbsp; ▫ [Change log 3.1.0 to 3.2.0](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration-change-log-3.0.0-to-3.1.0)<br>
 &nbsp;&nbsp; ▫ [Change log 2.3.2 to 3.0.0](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration-change-log-2.3.2-to-3.0.0)<br>
+&nbsp;&nbsp; ▫ [Change log 2.3.1 to 2.3.2](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration-change-log-2.3.1-to-2.3.2)<br>
 &nbsp;&nbsp; ▪ [Biomes](https://github.com/SlimeDog/BiomeRemap/wiki/Biomes)<br>
 ▪ [Localization](https://github.com/SlimeDog/BiomeRemap/wiki/Localization)<br>
 ▪ [Commands & Permissions](https://github.com/SlimeDog/BiomeRemap/wiki/Commands)<br>
