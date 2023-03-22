@@ -6,13 +6,15 @@ Welcome to the **BiomeRemap** wiki. Here you will find complete documentation, i
 
 ### Version support
 
-**BiomeRemap 3.1.0** is certified for **Spigot 1.19.x** and **Paper 1.19.x** only.
+**BiomeRemap 3.2.0** was certified for **Spigot 1.19.4** and **Paper 1.19.4** only.
 
-**BiomeRemap 3.0.4** is certified for **Spigot 1.19.x** and **Paper 1.19.x** only.
+**BiomeRemap 3.1.0** was certified for **Spigot 1.19.3** and **Paper 1.19.3** only.
 
-**BiomeRemap 3.0.0** is certified for **Spigot 1.18.x** and **Paper 1.18.x** only.
+**BiomeRemap 3.0.4** was certified for **Spigot 1.19.0** and **Paper 1.19.0** only.
 
-**BiomeRemap 2.3.2** was certified for **Spigot 1.17.x** and **Paper 1.17.x** only.
+**BiomeRemap 3.0.0** was certified for **Spigot 1.18.2** and **Paper 1.18.2** only.
+
+**BiomeRemap 2.3.2** was certified for **Spigot 1.17.1** and **Paper 1.17.1** only.
 
 **BiomeRemap 2.2.1** was certified for **Spigot 1.16.5** and **Paper 1.16.5** only.
 
