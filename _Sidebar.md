@@ -8,6 +8,7 @@
 &nbsp;&nbsp; ▫ [Change log 2.3.1 to 2.3.2](https://github.com/SlimeDog/BiomeRemap/wiki/Configuration-change-log-2.3.1-to-2.3.2)<br>
 &nbsp;&nbsp; ▪ [Biomes](https://github.com/SlimeDog/BiomeRemap/wiki/Biomes)<br>
 ▪ [Localization](https://github.com/SlimeDog/BiomeRemap/wiki/Localization)<br>
+&nbsp;&nbsp; ▫ [Formatting Codes](https://github.com/SlimeDog/SlimeDogCore/wiki/Formatting-Codes)<br>
 ▪ [Commands & Permissions](https://github.com/SlimeDog/BiomeRemap/wiki/Commands)<br>
 &nbsp;&nbsp; ▪ [List](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-list)<br>
 &nbsp;&nbsp; ▪ [Info](https://github.com/SlimeDog/BiomeRemap/wiki/Commands:-info)<br>
