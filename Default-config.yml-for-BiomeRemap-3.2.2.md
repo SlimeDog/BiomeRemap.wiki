@@ -1,3 +1,4 @@
+```
 # BiomeRemap
 # Remap biomes to create strange new worlds.
 #
@@ -375,3 +376,4 @@ biomemaps:
 # If 0, progress will not be reported.
 report-region-remap-progress: 5
 report-region-scan-progress: 10
+```
