@@ -6,6 +6,8 @@ Welcome to the **BiomeRemap** wiki. Here you will find complete documentation, i
 
 ### Version support
 
+**BiomeRemap 3.2.2** was certified for **Spigot 1.19.4**, **Spigot 1.20**, **Paper 1.19.4**, and **Paper 1.20** only.
+
 **BiomeRemap 3.2.0** was certified for **Spigot 1.19.4** and **Paper 1.19.4** only.
 
 **BiomeRemap 3.1.0** was certified for **Spigot 1.19.3** and **Paper 1.19.3** only.
