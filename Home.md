@@ -5,7 +5,7 @@ Welcome to the **BiomeRemap** wiki. Here you will find complete documentation, i
 ***
 
 ### Version Support
-See [Version Support](https://github.com/SlimeDog/AggressiveAnimals/wiki/Version-Support) for a list of certified versions and platforms.
+See [Version Support](https://github.com/SlimeDog/BiomeRemap/wiki/Version-Support) for a list of certified versions and platforms.
 
 ***
 
