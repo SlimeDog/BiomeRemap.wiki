@@ -1,6 +1,11 @@
 ![BiomeRemap-wiki](https://user-images.githubusercontent.com/17748923/155857483-b291491d-983b-4cfc-bcb6-a42e8f8e7185.png)
 
-### Version support
+### Certification platforms for AggressiveAnimals
+
+<table>
+<tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
+<tr><td> 3.2.3 </td><td> 2023-12-09 </td><td> 21.0.1   </td><td> 1.20.4-3966   </td><td> 1.20.4-319 </td></tr>
+</table>
 
 **BiomeRemap 3.2.2** was certified for **Spigot 1.19.4**, **Spigot 1.20.x**, **Paper 1.19.4**, and **Paper 1.20.x** only.
 
