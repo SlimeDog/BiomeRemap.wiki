@@ -4,31 +4,8 @@ Welcome to the **BiomeRemap** wiki. Here you will find complete documentation, i
 
 ***
 
-### Version support
-
-**BiomeRemap 3.2.2** was certified for **Spigot 1.19.4**, **Spigot 1.20.x**, **Paper 1.19.4**, and **Paper 1.20.x** only.
-
-**BiomeRemap 3.2.0** was certified for **Spigot 1.19.4** and **Paper 1.19.4** only.
-
-<!--
-**BiomeRemap 3.1.0** was certified for **Spigot 1.19.3** and **Paper 1.19.3** only.
-
-**BiomeRemap 3.0.4** was certified for **Spigot 1.19.0** and **Paper 1.19.0** only.
--->
-
-**BiomeRemap 3.0.0** was certified for **Spigot 1.18.2** and **Paper 1.18.2** only.
-
-**BiomeRemap 2.3.2** was certified for **Spigot 1.17.1** and **Paper 1.17.1** only.
-
-**BiomeRemap 2.2.1** was certified for **Spigot 1.16.5** and **Paper 1.16.5** only.
-
-**BiomeRemap 2.0.3** was certified for **Spigot 1.15.2** only.
-
-**BiomeRemap 1.0.1** was certified for **Spigot 1.14.4** only.
-
-**BiomeRemap** will not be backported to support previous Spigot/Paper releases or other non-Spigot variants; please don't ask.
-
-🚩 Only certified releases are supported.
+### Version Support
+See [Version Support](https://github.com/SlimeDog/AggressiveAnimals/wiki/Version-Support) for a list of certified versions and platforms.
 
 ***
 
