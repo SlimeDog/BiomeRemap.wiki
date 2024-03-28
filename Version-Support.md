@@ -3,7 +3,7 @@
 ### Certification platforms for BiomeRemap
 
 <table>
-<tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java</b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
+<tr><td><b>Version</b></td><td><b>Date</b></td><td><b>Java<sup>1</sup></b></td><td><b>Spigot</b></td><td><b>Paper</b></td></tr>
 <tr><td> 3.2.3 </td><td> 2023-12-09 </td><td> 21.0.1   </td><td> 1.20.4-3966   </td><td> 1.20.4-319 </td></tr>
 <tr><td> 3.2.2 </td><td> 2023-09-24 </td><td> 21       </td><td> 1.20.2        </td><td> 1.20.2     </td></tr>
 <tr><td> 3.2.0 </td><td> 2023-05-10 </td><td> 20       </td><td> 1.19.4        </td><td> 1.19.4     </td></tr>
@@ -22,6 +22,7 @@
 
 **BiomeRemap** will not be backported to support previous Spigot/Paper releases or other non-Spigot variants; please don't ask.
 
-🚩 Only certified releases are supported.
+🚩 Only the latest certified release for each platform is supported. Please update to the latest certified **BiomeRemap** release and platform release, before proceeding.
 
-***
+<hr width=25%>
+<sup>1</sup> Compatibility with previous Java versions is assumed, but not verified.
