@@ -1,3 +1,4 @@
+🛑 [End of Life](https://github.com/SlimeDog/BiomeRemap/wiki/End-of-Life)<br><br>
 ▪ [Overview](https://github.com/SlimeDog/BiomeRemap/wiki/)<br>
 ▪ [Version Support](https://github.com/SlimeDog/BiomeRemap/wiki/Version-Support) &#128681;<br>
 ▪ [How It Works](https://github.com/SlimeDog/BiomeRemap/wiki/HowItWorks)<br>
